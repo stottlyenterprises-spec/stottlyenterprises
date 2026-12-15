@@ -2,6 +2,7 @@
    Used by blog.html's topic sorter to pull matching posts from the entire archive,
    not just the front page's latest cards. */
 window.STOTTLY_POSTS = [
+  {"topic":"ai","href":"/blog/ai-year-end-workflow-review.html","date":"Dec 15, 2026","img":"/assets/blog/2026-12-15-ai-year-end-workflow-review.png","title":"Before Renewing an AI Tool, Review the Work It Actually Changed.","excerpt":"A year-end AI review should connect subscription cost to a measurable workflow outcome and accountable ownership.","tag":"AI Adoption"},
   {"topic":"leadership","href":"/blog/year-end-commitment-check.html","date":"Dec 14, 2026","img":"/assets/blog/2026-12-14-year-end-commitment-check.png","title":"The Final Working Weeks Need a Commitment Check.","excerpt":"A focused review of year-end promises keeps unfinished work from becoming January surprises.","tag":"Leadership & Organizational Design"},
   {"topic":"operations","href":"/blog/weekly-recap-authority-evidence.html","date":"Dec 13, 2026","img":"/assets/blog/weekly-recap-banner.png","title":"Weekly Recap: Authority and Evidence Belong Together.","excerpt":"The week connected decision timing, inventory, AI exceptions, customer escalation, margin, and backup coverage.","tag":"Weekly Recap"},
   {"topic":"workforce","href":"/blog/backup-coverage-audit.html","date":"Dec 12, 2026","img":"/assets/blog/2026-12-12-backup-coverage-audit.png","title":"Before Monday, Test One Backup Assignment.","excerpt":"A short coverage test can reveal whether critical work is actually transferable.","tag":"Workforce & Employment"},
