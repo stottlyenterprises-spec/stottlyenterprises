@@ -42,8 +42,8 @@ check "raw em-dash character (not &mdash; entity)" $'\xe2\x80\x94'
 
 echo
 echo "=== Stale D.E.E.D.S. wording ==="
-check "August or 'this month' launch wording (should be September)" \
-  '(D\.E\.E\.D\.S\.[^<]{0,100}(launches this month|launch[^<]{0,40}August)|launch[^<]{0,40}August[^<]{0,80}D\.E\.E\.D\.S\.)'
+check "Outdated launch wording in sitewide ticker" \
+  '(New: D\.E\.E\.D\.S\. launches (in (August|September)|this month)|Agentic Forge targets Q4 2026 &rarr;)'
 
 if [ "$FAIL" -eq 0 ]; then
   echo

@@ -15,8 +15,8 @@
 - CryptoifAI (https://www.stottlyenterprises.com/ventures/cryptoifai): a free, autonomous cryptocurrency trading system built by StottifAI, live and trading real funds, now on version 2, with 8 independent risk safeguards on every trade.
 - Gurilla Studios (https://gurilla-studios.com/): full-service media production studio based in Davenport, Florida, covering brand, editorial, social, video, sound, graphic design, advertising, web, and AI-assisted production.
 - CartCurios (https://cartcurios.com/): product curation venture publishing research-backed roundups of top-rated products, under the brand TopRated Picks.
-- Agentic Forge: a business operating system in development, meant to replace the patchwork of separate project management, communication, document, and AI tools most companies run on. Version 1.0 is targeted for Q4 2026.
-- D.E.E.D.S.: Stottly Enterprises' first App Store app, a private personal operating system for tasks, goals, health, relationships, business, calendar, and reflection. Currently in alpha; public launch targeted for September 2026.
+- Agentic Forge: a business operating system in development, meant to replace the patchwork of separate project management, communication, document, and AI tools most companies run on. Version 1.0 is targeted for late Q1 2027.
+- D.E.E.D.S.: Stottly Enterprises' first App Store app, a private personal operating system for tasks, goals, health, relationships, business, calendar, and reflection. Currently in alpha; public launch targeted for Q1 2027.
 
 ## Flagship client work
 
